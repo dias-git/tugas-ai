@@ -1,0 +1,40 @@
+name: tugas_ai
+description: Aplikasi Mobile Berbasis AI menggunakan Flutter dan Google Gemini
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+
+dependencies:
+  google_generative_ai: ^0.4.7
+  flutter:
+    sdk: flutter
+    
+
+  # HTTP untuk request API Gemini
+  http: ^1.2.0
+
+  # Icon iOS
+  cupertino_icons: ^1.0.6
+  firebase_core: ^4.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Jika nanti mau pakai gambar / icon
+  
+    
+
+  # Jika mau pakai font (opsional)
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf

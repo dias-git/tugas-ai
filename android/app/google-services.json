@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701378596600",
+    "project_id": "tugas-ai-8275f",
+    "storage_bucket": "tugas-ai-8275f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701378596600:android:4647a859230cf275ecb50d",
+        "android_client_info": {
+          "package_name": "com.example.tugas_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7PdmK9lGOCB69dvsd4GOgiFCgXzTK1c8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
